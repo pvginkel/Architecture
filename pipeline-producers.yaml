@@ -337,3 +337,6 @@ producers:
   - id: dev-guides-deploy
     repo: pvginkel/DevGuidesDeploy
     jenkinsJob: AaC/DevGuidesDeploy
+  - id: sonos-controller-deploy
+    repo: pvginkel/SonosControllerDeploy
+    jenkinsJob: AaC/SonosControllerDeploy
