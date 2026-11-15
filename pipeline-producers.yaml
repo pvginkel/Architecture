@@ -96,6 +96,9 @@ producers:
   - id: infra-statistics-display
     repo: pvginkel/InfraStatisticsDisplay
     jenkinsJob: AaC/InfraStatisticsDisplay
+  - id: sonos-display
+    repo: pvginkel/SonosDisplay
+    jenkinsJob: AaC/SonosDisplay
   - id: intercom-server
     repo: pvginkel/IntercomServer
     jenkinsJob: AaC/IntercomServer
