@@ -99,6 +99,9 @@ producers:
   - id: sonos-display
     repo: pvginkel/SonosDisplay
     jenkinsJob: AaC/SonosDisplay
+  - id: toilet-automation
+    repo: pvginkel/ToiletAutomation
+    jenkinsJob: AaC/ToiletAutomation
   - id: intercom-server
     repo: pvginkel/IntercomServer
     jenkinsJob: AaC/IntercomServer
