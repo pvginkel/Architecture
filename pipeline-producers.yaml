@@ -114,6 +114,9 @@ producers:
     repo: pvginkel/MyDownloadsClient
     jenkinsJob: AaC/MyDownloadsClient
     defaultLogo: mydownloads
+  - id: intercom-client
+    repo: pvginkel/IntercomClient
+    jenkinsJob: AaC/IntercomClient
   - id: kitchen-display
     repo: pvginkel/KitchenDisplay
     jenkinsJob: AaC/KitchenDisplay
