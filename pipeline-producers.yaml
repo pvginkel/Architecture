@@ -118,6 +118,7 @@ producers:
   - id: intercom-client
     repo: pvginkel/IntercomClient
     jenkinsJob: AaC/IntercomClient
+    defaultLogo: intercom-server
   - id: kitchen-display
     repo: pvginkel/KitchenDisplay
     jenkinsJob: AaC/KitchenDisplay
